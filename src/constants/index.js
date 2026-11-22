@@ -37,7 +37,7 @@ const navIcons = [
     },
 ];
 const users = [
-    { id: 1, name: "Ghassen", avatar: "/images/avatar.jpeg", current: true },
+    { id: 1, name: "Si Ghassen", avatar: "/images/avatar.jpeg", current: true },
     { id: 2, name: "Guest", avatar: "/images/guest.png" },
 ];
 const POPOVER_CONFIG = {
@@ -330,58 +330,52 @@ const WORK_LOCATION = {
             ],
         },
 
+
         // ▶ Project 3
         {
             id: 7,
-            name: "Food Delivery App",
+            name: "PrimeCode",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-80",
-            windowPosition: "top-[33vh] left-7",
+            windowPosition: "top-[33vh] left-13",
             children: [
                 {
                     id: 1,
-                    name: "Food Delivery App Project.txt",
+                    name: "PrimeCode Project.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
                     description: [
-                        "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
-                        "Instead of making calls or waiting in line, you can browse menus, customize orders, and track deliveries in real time.",
-                        "Think of it like having your favorite restaurants in your pocket—ready to deliver anytime, anywhere.",
-                        "It’s built with React Native, so it works smoothly on both iOS and Android with a clean, modern design.",
+                        "PrimeCode is a terminal-based AI coding agent that brings intelligent development assistance directly into your local projects.",
+                        "Instead of switching between editors and AI chat interfaces, you can plan, explore, and build directly from your terminal.",
+                        "Think of it like having an AI-powered development partner that understands your codebase, helps you plan solutions, and implements changes.",
+                        "It's built with Bun, TypeScript, React, and OpenTUI, combining a modern terminal interface with AI-powered coding capabilities.",
                     ],
                 },
                 {
                     id: 2,
-                    name: "food-delivery-app.com",
+                    name: "primecode",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/LKrX390fJMw?si=cExkuVhf2DTV9G2-",
+                    href: "https://github.com/Sighassenk/primecode",
                     position: "top-10 right-20",
                 },
                 {
-                    id: 4,
-                    name: "food-delivery-app.png",
+                    id: 3,
+                    name: "primecode.png",
                     icon: "/images/image.png",
                     kind: "file",
                     fileType: "img",
                     position: "top-52 right-80",
-                    imageUrl: "/images/project-3.png",
+                    imageUrl: "/images/primecode.png",
                 },
-                {
-                    id: 5,
-                    name: "Design.fig",
-                    icon: "/images/plain.png",
-                    kind: "file",
-                    fileType: "fig",
-                    href: "https://google.com",
-                    position: "top-60 right-20",
-                },
+
             ],
         },
+
     ],
 };
 
