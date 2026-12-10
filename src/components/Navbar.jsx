@@ -1,6 +1,6 @@
 import dayjs from 'dayjs'
 import {navIcons, navLinks} from "#constants/index.js";
-import useWindowStore from "#Store/window.js";
+import useWindowStore from "#Store/Window.js";
 import usePopoverStore from "#Store/popover.js";
 
 const Navbar = () => {

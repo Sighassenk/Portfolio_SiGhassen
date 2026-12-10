@@ -4,7 +4,7 @@ import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import useLocationStore from "#Store/location.js";
 import {locations} from "#constants/index.js";
 import {clsx} from "clsx";
-import useWindowStore  from "#Store/window.js";
+import useWindowStore  from "#Store/Window.js";
 
 const Finder = () => {
     const {openWindow}=useWindowStore();

@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { Mail, Search } from "lucide-react";
 
-import WindowWrapper from "#hoc/windowWrapper.jsx";
+import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import WindowControls from "#components/WindowControls.jsx";
 import { gallery, photosLinks } from "#constants/index.js";
-import useWindowStore from "#Store/window.js";
+import useWindowStore from "#Store/Window.js";
 import clsx from "clsx";
 
 const Photos = () => {

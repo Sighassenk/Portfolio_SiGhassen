@@ -1,6 +1,6 @@
 import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import WindowControls from "#components/WindowControls.jsx";
-import useWindowStore  from "#Store/window.js";
+import useWindowStore  from "#Store/Window.js";
 const Image = () => {
     const { windows } = useWindowStore();
     const data = windows.imgfile?.data;

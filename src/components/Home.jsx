@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { useGSAP } from "@gsap/react";
 import { Draggable } from "gsap/Draggable";
 import useLocationStore from "#Store/location.js";
-import useWindowStore from "#Store/window.js";
+import useWindowStore from "#Store/Window.js";
 
 const projects = locations.work?.children ?? [];
 

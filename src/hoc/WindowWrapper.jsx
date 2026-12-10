@@ -1,4 +1,4 @@
-import useWindowStore from "#Store/window.js";
+import useWindowStore from "#Store/Window.js";
 import { useLayoutEffect,useRef } from "react";
 import {useGSAP} from "@gsap/react"
 import gsap from "gsap";

@@ -1,4 +1,4 @@
-import WindowWrapper from "#hoc/windowWrapper.jsx";
+import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import {PanelLeft, ShieldHalf, Search, ChevronLeft, ChevronRight, Share, Plus, Copy, MoveRight} from "lucide-react";
 import WindowControls from "#components/WindowControls.jsx";
 import {blogPosts} from "#constants/index.js";
