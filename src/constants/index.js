@@ -1,4 +1,13 @@
+import {
+    Code2,
+    Smartphone,
+    Palette,
+    Server,
+    Database,
+    Wrench,
+} from "lucide-react";
 const navLinks = [
+
     {
         id: 1,
         name: "Projects",
@@ -95,47 +104,52 @@ const blogPosts = [
     },
     {
         id: 2,
-        date: "Aug 28, 2025",
-        title: "The Ultimate Guide to Mastering Three.js for 3D Development",
-        image: "/images/blog2.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+        date: "Dec 9, 2026",
+        title: "Why Greedy Algorithms Work (And When They Don't)",
+        image: "/images/blog2.webp",
+        link: "https://codeforces.com/blog/entry/159724",
     },
     {
         id: 3,
-        date: "Aug 15, 2025",
-        title: "The Ultimate Guide to Mastering GSAP Animations",
+        date: "Oct 15, 2025",
+        title: "Why Your O(n²) Solution TLEs (And How to Think in Complexity)",
         image: "/images/blog3.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+        link: "https://lnkd.in/p/ehttvyqJ",
     },
 ];
 
 const techStack = [
     {
         category: "Frontend",
+        icon: Code2,
         items: ["React.js", "Angular", "TypeScript"],
     },
     {
         category: "Mobile",
+        icon: Smartphone,
         items: ["Flutter", "Dart"],
     },
     {
         category: "Styling",
+        icon: Palette,
         items: ["Tailwind CSS", "Sass", "CSS"],
     },
     {
         category: "Backend",
-        items: ["Node.js", "Express", "NestJS", "SpringBoot"],
+        icon: Server,
+        items: ["Node.js", "Express", "NestJS", "Spring Boot"],
     },
     {
         category: "Database",
+        icon: Database,
         items: ["MongoDB", "PostgreSQL"],
     },
     {
         category: "Dev Tools",
+        icon: Wrench,
         items: ["Git", "GitHub", "Docker"],
     },
 ];
-
 const socials = [
     {
         id: 1,
@@ -196,24 +210,17 @@ const photosLinks = [
 ];
 
 const gallery = [
-    {
-        id: 1,
-        img: "/images/gal1.png",
-    },
-    {
-        id: 2,
-        img: "/images/gal2.png",
-    },
-    {
-        id: 3,
-        img: "/images/gal3.png",
-    },
-    {
-        id: 4,
-        img: "/images/gal4.png",
-    },
-];
+    { id: 1, img: "/images/people3.jpeg", categories: ["Favorites","People"] },
+    { id: 9, img: "/images/gal3.jpeg", categories: ["Places"] },
+    { id: 2, img: "/images/marathon.jpeg", categories: ["Favorites", "Memories"] },
+    { id: 3, img: "/images/casual-me.jpeg", categories: ["Memories"] },
 
+    { id: 4, img: "/images/gal3.jpg", categories: ["Places"] },
+    { id: 5, img: "/images/people1.jpg", categories: ["People"] },
+    { id: 6, img: "/images/people2.jpg", categories: ["People"] },
+    { id: 7, img: "/images/people4.jpg", categories: ["People"] },
+    { id: 8, img: "/images/gal1.jpg", categories: ["Places"] },
+];
 export {
     navLinks,
     navIcons,
@@ -302,11 +309,11 @@ const WORK_LOCATION = {
                 },
                 {
                     id: 2,
-                    name: "ai-resume-analyzer.com",
+                    name: "ai-resume-analyzer",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/iYOz165wGkQ?si=R1hs8Legl200m0Cl",
+                    href: "https://github.com/Sighassenk/ai-resume-analyzer",
                     position: "top-20 left-20",
                 },
                 {

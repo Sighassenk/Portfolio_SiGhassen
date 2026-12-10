@@ -272,22 +272,36 @@ body {
         }
     }
 
-    #terminal {
-        @apply w-xl absolute top-32 left-1/12 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
 
-        h2 {
-            @apply font-bold text-sm text-center w-full;
+    #terminal {
+        @apply w-xl absolute top-32 left-1/12
+        bg-[#0D1117] text-white
+        shadow-2xl drop-shadow-2xl
+        rounded-xl overflow-hidden
+        border border-[#30363D];
+
+        #window-header {
+            @apply bg-[#161B22] text-white
+            border-b border-[#30363D];
+
+            h2 {
+                @apply font-bold text-sm text-center w-full;
+            }
         }
 
         .techstack {
-            @apply text-sm font-roboto p-5;
+            @apply text-sm font-roboto p-5
+            bg-[#0D1117] text-white;
 
             .label {
-                @apply flex items-center ms-10 mt-7;
+                @apply flex items-center ms-10 mt-7
+                text-gray-400;
             }
 
             .content {
-                @apply py-5 my-5 border-y border-dashed space-y-1;
+                @apply py-5 my-5
+                border-y border-dashed border-[#30363D]
+                space-y-1;
 
                 li {
                     .check {
@@ -299,7 +313,7 @@ body {
                     }
 
                     ul {
-                        @apply flex items-center gap-3;
+                        @apply flex items-center gap-3 text-white;
                     }
                 }
             }
@@ -308,15 +322,16 @@ body {
                 @apply text-[#00A154] space-y-1;
 
                 p {
-                    @apply flex items-center;
+                    @apply flex items-center text-white;
 
                     svg {
-                        @apply w-5 me-5;
+                        @apply text-[#00A154] w-5 me-5;
                     }
                 }
             }
         }
     }
+
 
     #contact {
         @apply max-w-2xl absolute top-60 left-5/12 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
@@ -347,7 +362,7 @@ body {
     }
 
     #photos {
-        @apply max-w-3xl absolute top-96 left-1/2 -translate-y-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
+        @apply w-3xl absolute top-96 left-1/2 -translate-y-1/2 bg-white shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden;
 
         .sidebar {
             @apply w-3/12 flex-none bg-gray-50 border-r border-gray-200 flex flex-col p-5;
@@ -360,8 +375,12 @@ body {
                 li {
                     @apply flex space-y-1 items-center gap-2 px-3 py-2 rounded-md cursor-pointer transition-colors;
 
-                    &:first-child {
+                    &.active {
                         @apply bg-blue-100 text-blue-700;
+                    }
+
+                    &.not-active {
+                        @apply text-gray-700 hover:bg-gray-200;
                     }
 
                     img {
@@ -376,10 +395,10 @@ body {
         }
 
         .gallery {
-            @apply p-5;
+            @apply p-5 flex-1 h-[26rem] overflow-y-auto;
 
             ul {
-                @apply grid grid-cols-5 grid-rows-5 gap-2.5;
+                @apply grid grid-cols-2 auto-rows-[14rem] gap-2.5;
 
                 li {
                     img {
@@ -387,19 +406,7 @@ body {
                     }
 
                     &:first-child {
-                        @apply row-start-1 row-span-3 col-start-1 col-span-3;
-                    }
-
-                    &:nth-child(2) {
-                        @apply row-start-1 row-span-3 col-start-4 col-span-2;
-                    }
-
-                    &:nth-child(3) {
-                        @apply row-start-4 row-span-2 col-start-3 col-span-3;
-                    }
-
-                    &:last-child {
-                        @apply row-start-4 row-span-2 col-start-1 col-span-2;
+                        @apply col-span-2;
                     }
                 }
             }
