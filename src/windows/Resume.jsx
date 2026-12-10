@@ -1,4 +1,4 @@
-import WindowWrapper from "#hoc/WindowWrapper.jsx";
+import WindowWrapper from "#hoc/windowWrapper.jsx";
 import WindowControls from "#components/WindowControls.jsx";
 import { Download } from "lucide-react";
 import { pdfjs,Document,Page } from 'react-pdf';
