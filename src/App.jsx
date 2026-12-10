@@ -8,7 +8,7 @@ import Dock from "#components/Dock.jsx";
 import Home from "#components/Home.jsx";
 
 
-import {Safari, Terminal,Resume,Finder,Text,Image,Contact,Wifi,User,Photos} from "#windows";
+import {Safari, Terminal,Resume,Finder,Text,Image,Contact,Wifi,User,Photos} from "#Windows";
 gsap.registerPlugin(Draggable);
 
 const App = () => {

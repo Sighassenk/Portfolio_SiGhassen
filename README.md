@@ -161,7 +161,7 @@ export default defineConfig({
             "#constants": resolve(__dirname, "src/constants"),
             "#Store": resolve(__dirname, "src/Store"),
             "#hoc": resolve(__dirname, "src/hoc"),
-            "#windows": resolve(__dirname, "src/windows"),
+            "#windows": resolve(__dirname, "src/Windows"),
         },
     },
 });
@@ -178,7 +178,7 @@ Optional `jsconfig.json` for editor autocomplete:
             "#constants/*": ["src/constants/*"],
             "#Store/*": ["src/Store/*"],
             "#hoc/*": ["src/hoc/*"],
-            "#windows/*": ["src/windows/*"]
+            "#windows/*": ["src/Windows/*"]
         }
     }
 }
