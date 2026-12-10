@@ -6,8 +6,7 @@ import { resolve, dirname } from 'path'
 import { fileURLToPath } from 'url'
 
 export default defineConfig({
-    base: "Portfolio_SiGhassen",
-
+    base: '/Portfolio_SiGhassen/',
     plugins: [react(), tailwindcss()],
 
     resolve: {
