@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { LockKeyhole } from "lucide-react";
+import { asset } from "#constants/index.js";
 import usePopoverStore from "#Store/popover.js";
 
 const otherNetworks = ["Hire_Me_5G", "Ghassen_Network", "YourNextDeveloper_67B7"];
@@ -30,10 +32,10 @@ const Wifi = () => {
                         <h4>Known Network</h4>
                         <div className="network">
                             <div className="badge">
-                                <img src="/icons/wifi.svg" alt="" />
+                                <img src={asset("/icons/wifi.svg")} alt="" />
                             </div>
                             <p>Secure Wi-Fi</p>
-                            <img src="/icons/lock.svg" alt="" className="lock" />
+                            <LockKeyhole className="lock" aria-label="Secured network" />
                         </div>
 
                         <hr />

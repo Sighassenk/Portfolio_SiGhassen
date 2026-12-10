@@ -1,6 +1,6 @@
 import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import WindowControls from "#components/WindowControls.jsx";
-import {socials} from "#constants/index.js";
+import {asset, socials} from "#constants/index.js";
 
 
 const Contact = () => {
@@ -13,7 +13,7 @@ const Contact = () => {
 
             <div className="p-5 space-y-5">
                 <img
-                    src="/images/ghassen.jpeg"
+                    src={asset("/images/ghassen.jpeg")}
                     alt="Ghassen"
                     className="w-20 h-20 rounded-full object-cover"
                 />

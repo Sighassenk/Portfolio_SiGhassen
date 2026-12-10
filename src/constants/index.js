@@ -6,6 +6,7 @@ import {
     Database,
     Wrench,
 } from "lucide-react";
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
 const navLinks = [
 
     {
@@ -28,26 +29,26 @@ const navLinks = [
 const navIcons = [
     {
         id: 1,
-        img: "/icons/wifi.svg",popover: "wifi",
+        img: asset("/icons/wifi.svg"),popover: "wifi",
     },
     {
         id: 2,
-        img: "/icons/search.svg",
+        img: asset("/icons/search.svg"),
     },
     {
         id: 3,
-        img: "/icons/user.svg",
+        img: asset("/icons/user.svg"),
         popover: "user"
 
     },
     {
         id: 4,
-        img: "/icons/mode.svg",
+        img: asset("/icons/mode.svg"),
     },
 ];
 const users = [
-    { id: 1, name: "Si Ghassen", avatar: "/images/avatar.jpeg", current: true },
-    { id: 2, name: "Guest", avatar: "/images/guest.png" },
+    { id: 1, name: "Si Ghassen", avatar: asset("/images/avatar.jpeg"), current: true },
+    { id: 2, name: "Guest", avatar: asset("/images/guest.png") },
 ];
 const POPOVER_CONFIG = {
     wifi: { isOpen: false },
@@ -99,21 +100,21 @@ const blogPosts = [
         date: "Nov 7, 2026",
         title:
             "Zustand: State Management Without the Redux Boilerplate",
-        image: "/images/blog1.png",
+        image: asset("/images/blog1.png"),
         link: "https://dev.to/ghassen_khaldi_ac8aef8ea2/zustand-state-management-without-the-redux-boilerplate-4bda",
     },
     {
         id: 2,
         date: "Dec 9, 2026",
         title: "Why Greedy Algorithms Work (And When They Don't)",
-        image: "/images/blog2.webp",
+        image: asset("/images/blog2.webp"),
         link: "https://codeforces.com/blog/entry/159724",
     },
     {
         id: 3,
         date: "Oct 15, 2025",
         title: "Why Your O(n²) Solution TLEs (And How to Think in Complexity)",
-        image: "/images/blog3.png",
+        image: asset("/images/blog3.png"),
         link: "https://lnkd.in/p/ehttvyqJ",
     },
 ];
@@ -154,28 +155,28 @@ const socials = [
     {
         id: 1,
         text: "Github",
-        icon: "/icons/github.svg",
+        icon: asset("/icons/github.svg"),
         bg: "#181717",
         link: "https://github.com/Sighassenk",
     },
     {
         id: 2,
         text: "Email",
-        icon: "/icons/email.svg",
+        icon: asset("/icons/email.svg"),
         bg: "#EA4335",
         link: "https://mail.google.com/mail/?view=cm&fs=1&to=khaldighassen17@gmail.com",
     },
     {
         id: 3,
         text: "CodeForces",
-        icon: "/icons/codeforces.svg",
+        icon: asset("/icons/codeforces.svg"),
         bg: "#1F8ACB",
         link: "https://codeforces.com/profile/GhassenCC",
     },
     {
         id: 4,
         text: "LinkedIn",
-        icon: "/icons/linkedin.svg",
+        icon: asset("/icons/linkedin.svg"),
         bg: "#05b6f6",
         link: "https://www.linkedin.com/in/ghassen-khaldi-1bb110326/",
     },
@@ -184,42 +185,42 @@ const socials = [
 const photosLinks = [
     {
         id: 1,
-        icon: "/icons/gicon1.svg",
+        icon: asset("/icons/gicon1.svg"),
         title: "Library",
     },
     {
         id: 2,
-        icon: "/icons/gicon2.svg",
+        icon: asset("/icons/gicon2.svg"),
         title: "Memories",
     },
     {
         id: 3,
-        icon: "/icons/file.svg",
+        icon: asset("/icons/file.svg"),
         title: "Places",
     },
     {
         id: 4,
-        icon: "/icons/gicon4.svg",
+        icon: asset("/icons/gicon4.svg"),
         title: "People",
     },
     {
         id: 5,
-        icon: "/icons/gicon5.svg",
+        icon: asset("/icons/gicon5.svg"),
         title: "Favorites",
     },
 ];
 
 const gallery = [
-    { id: 1, img: "/images/people3.jpeg", categories: ["Favorites","People"] },
-    { id: 9, img: "/images/gal3.jpeg", categories: ["Places"] },
-    { id: 2, img: "/images/marathon.jpeg", categories: ["Favorites", "Memories"] },
-    { id: 3, img: "/images/casual-me.jpeg", categories: ["Memories"] },
+    { id: 1, img: asset("/images/people3.jpeg"), categories: ["Favorites","People"] },
+    { id: 9, img: asset("/images/gal3.jpeg"), categories: ["Places"] },
+    { id: 2, img: asset("/images/marathon.jpeg"), categories: ["Favorites", "Memories"] },
+    { id: 3, img: asset("/images/casual-me.jpeg"), categories: ["Memories"] },
 
-    { id: 4, img: "/images/gal3.jpg", categories: ["Places"] },
-    { id: 5, img: "/images/people1.jpg", categories: ["People"] },
-    { id: 6, img: "/images/people2.jpg", categories: ["People"] },
-    { id: 7, img: "/images/people4.jpg", categories: ["People"] },
-    { id: 8, img: "/images/gal1.jpg", categories: ["Places"] },
+    { id: 4, img: asset("/images/gal3.jpg"), categories: ["Places"] },
+    { id: 5, img: asset("/images/people1.jpg"), categories: ["People"] },
+    { id: 6, img: asset("/images/people2.jpg"), categories: ["People"] },
+    { id: 7, img: asset("/images/people4.jpg"), categories: ["People"] },
+    { id: 8, img: asset("/images/gal1.jpg"), categories: ["Places"] },
 ];
 export {
     navLinks,
@@ -230,21 +231,23 @@ export {
     socials,
     photosLinks,
     gallery,
-    users,POPOVER_CONFIG
+    users,
+    POPOVER_CONFIG,
+    asset,
 };
 
 const WORK_LOCATION = {
     id: 1,
     type: "work",
     name: "Work",
-    icon: "/icons/work.svg",
+    icon: asset("/icons/work.svg"),
     kind: "folder",
     children: [
         // ▶ Project 1
         {
             id: 5,
             name: "Skilled - AI Agent Skills Marketplace",
-            icon: "/images/folder.png",
+            icon: asset("/images/folder.png"),
             kind: "folder",
             position: "top-10 left-5",
             windowPosition: "top-[5vh] left-5",
@@ -252,7 +255,7 @@ const WORK_LOCATION = {
                 {
                     id: 1,
                     name: "Skilled Project.txt",
-                    icon: "/images/txt.png",
+                    icon: asset("/images/txt.png"),
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
@@ -266,7 +269,7 @@ const WORK_LOCATION = {
                 {
                     id: 2,
                     name: "GitHub",
-                    icon: "/images/safari.png",
+                    icon: asset("/images/safari.png"),
                     kind: "file",
                     fileType: "url",
                     href: "https://github.com/Sighassenk/Skilled",
@@ -275,11 +278,11 @@ const WORK_LOCATION = {
                 {
                     id: 3,
                     name: "skilled.png",
-                    icon: "/images/image.png",
+                    icon: asset("/images/image.png"),
                     kind: "file",
                     fileType: "img",
                     position: "top-52 right-80",
-                    imageUrl: "/images/skilled.png",
+                    imageUrl: asset("/images/skilled.png"),
                 },
             ],
         },
@@ -288,7 +291,7 @@ const WORK_LOCATION = {
         {
             id: 6,
             name: "AI Resume Analyzer",
-            icon: "/images/folder.png",
+            icon: asset("/images/folder.png"),
             kind: "folder",
             position: "top-52 right-80",
             windowPosition: "top-[20vh] left-7",
@@ -296,7 +299,7 @@ const WORK_LOCATION = {
                 {
                     id: 1,
                     name: "AI Resume Analyzer Project.txt",
-                    icon: "/images/txt.png",
+                    icon: asset("/images/txt.png"),
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 right-10",
@@ -310,7 +313,7 @@ const WORK_LOCATION = {
                 {
                     id: 2,
                     name: "ai-resume-analyzer",
-                    icon: "/images/safari.png",
+                    icon: asset("/images/safari.png"),
                     kind: "file",
                     fileType: "url",
                     href: "https://github.com/Sighassenk/ai-resume-analyzer",
@@ -319,16 +322,16 @@ const WORK_LOCATION = {
                 {
                     id: 4,
                     name: "ai-resume-analyzer.png",
-                    icon: "/images/image.png",
+                    icon: asset("/images/image.png"),
                     kind: "file",
                     fileType: "img",
                     position: "top-52 left-80",
-                    imageUrl: "/images/project-2.png",
+                    imageUrl: asset("/images/project-2.png"),
                 },
                 {
                     id: 5,
                     name: "Design.fig",
-                    icon: "/images/plain.png",
+                    icon: asset("/images/plain.png"),
                     kind: "file",
                     fileType: "fig",
                     href: "https://google.com",
@@ -342,7 +345,7 @@ const WORK_LOCATION = {
         {
             id: 7,
             name: "PrimeCode",
-            icon: "/images/folder.png",
+            icon: asset("/images/folder.png"),
             kind: "folder",
             position: "top-10 left-80",
             windowPosition: "top-[33vh] left-13",
@@ -350,7 +353,7 @@ const WORK_LOCATION = {
                 {
                     id: 1,
                     name: "PrimeCode Project.txt",
-                    icon: "/images/txt.png",
+                    icon: asset("/images/txt.png"),
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
@@ -364,7 +367,7 @@ const WORK_LOCATION = {
                 {
                     id: 2,
                     name: "primecode",
-                    icon: "/images/safari.png",
+                    icon: asset("/images/safari.png"),
                     kind: "file",
                     fileType: "url",
                     href: "https://github.com/Sighassenk/primecode",
@@ -373,11 +376,11 @@ const WORK_LOCATION = {
                 {
                     id: 3,
                     name: "primecode.png",
-                    icon: "/images/image.png",
+                    icon: asset("/images/image.png"),
                     kind: "file",
                     fileType: "img",
                     position: "top-52 right-80",
-                    imageUrl: "/images/primecode.png",
+                    imageUrl: asset("/images/primecode.png"),
                 },
 
             ],
@@ -390,45 +393,45 @@ const ABOUT_LOCATION = {
     id: 2,
     type: "about",
     name: "About me",
-    icon: "/icons/info.svg",
+    icon: asset("/icons/info.svg"),
     kind: "folder",
     children: [
         {
             id: 1,
             name: "me.png",
-            icon: "/images/image.png",
+            icon: asset("/images/image.png"),
             kind: "file",
             fileType: "img",
             position: "top-10 left-5",
-            imageUrl: "/images/ghassen.jpeg",
+            imageUrl: asset("/images/ghassen.jpeg"),
         },
         {
             id: 2,
             name: "casual-me.png",
-            icon: "/images/image.png",
+            icon: asset("/images/image.png"),
             kind: "file",
             fileType: "img",
             position: "top-28 right-72",
-            imageUrl: "/images/casual-me.jpeg",
+            imageUrl: asset("/images/casual-me.jpeg"),
         },
         {
             id: 3,
             name: "conference-me.png",
-            icon: "/images/image.png",
+            icon: asset("/images/image.png"),
             kind: "file",
             fileType: "img",
             position: "top-52 left-80",
-            imageUrl: "/images/conference-me.jpeg",
+            imageUrl: asset("/images/conference-me.jpeg"),
         },
         {
             id: 4,
             name: "about-me.txt",
-            icon: "/images/txt.png",
+            icon: asset("/images/txt.png"),
             kind: "file",
             fileType: "txt",
             position: "top-60 left-5",
             subtitle: "Meet the Developer Behind the Code",
-            image: "/images/me.jpeg",
+            image: asset("/images/me.jpeg"),
             description: [
                 "Hey! I'm Ghassen, a Computer Science student and software engineer who enjoys turning ideas into functional, well-designed applications.\n",
                 "I work with technologies like React, Angular, Node.js, Python, and C++, and I'm always exploring new things, from AI and machine learning to backend systems and cybersecurity.",
@@ -443,13 +446,13 @@ const RESUME_LOCATION = {
     id: 3,
     type: "resume",
     name: "Resume",
-    icon: "/icons/file.svg",
+    icon: asset("/icons/file.svg"),
     kind: "folder",
     children: [
         {
             id: 1,
             name: "Resume.pdf",
-            icon: "/images/pdf.png",
+            icon: asset("/images/pdf.png"),
             kind: "file",
             fileType: "pdf",
             // you can add `href` if you want to open a hosted resume
@@ -462,26 +465,26 @@ const TRASH_LOCATION = {
     id: 4,
     type: "trash",
     name: "Trash",
-    icon: "/icons/trash.svg",
+    icon: asset("/icons/trash.svg"),
     kind: "folder",
     children: [
         {
             id: 1,
             name: "trash1.png",
-            icon: "/images/image.png",
+            icon: asset("/images/image.png"),
             kind: "file",
             fileType: "img",
             position: "top-10 left-10",
-            imageUrl: "/images/trash-1.jpeg",
+            imageUrl: asset("/images/trash-1.jpeg"),
         },
         {
             id: 2,
             name: "trash2.png",
-            icon: "/images/image.png",
+            icon: asset("/images/image.png"),
             kind: "file",
             fileType: "img",
             position: "top-40 left-80",
-            imageUrl: "/images/trash-2.jpeg",
+            imageUrl: asset("/images/trash-2.jpeg"),
         },
     ],
 };

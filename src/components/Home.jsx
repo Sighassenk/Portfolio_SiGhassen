@@ -1,4 +1,4 @@
-import { locations } from "#constants";
+import { asset, locations } from "#constants";
 import clsx from "clsx";
 import { useGSAP } from "@gsap/react";
 import { Draggable } from "gsap/Draggable";
@@ -28,7 +28,7 @@ const Home = () => {
                         className={clsx("group folder", project.windowPosition)}
                         onClick={() => handleOpenProjectFinder(project)}
                     >
-                        <img src="/images/folder.png" alt={project.name} />
+                        <img src={asset("/images/folder.png")} alt={project.name} />
                         <p>{project.name}</p>
                     </li>
                 ))}

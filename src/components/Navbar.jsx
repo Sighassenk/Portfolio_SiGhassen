@@ -1,5 +1,5 @@
 import dayjs from 'dayjs'
-import {navIcons, navLinks} from "#constants/index.js";
+import {asset, navIcons, navLinks} from "#constants/index.js";
 import useWindowStore from "#Store/Window.js";
 import usePopoverStore from "#Store/popover.js";
 
@@ -9,7 +9,7 @@ const Navbar = () => {
     return (
         <nav>
             <div>
-                <img src={"/images/logo.svg"} alt={"logo"} />
+                <img src={asset("/images/logo.svg")} alt={"logo"} />
                 <p className={"font-bold"}>Ghassen's Portfolio</p>
                 <ul>
                     {

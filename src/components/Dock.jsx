@@ -1,5 +1,5 @@
 import {useRef} from "react";
-import {dockApps} from "#constants/index.js";
+import {asset, dockApps} from "#constants/index.js";
 import {Tooltip} from "react-tooltip";
 import {useGSAP} from "@gsap/react";
 import gsap from "gsap";
@@ -68,7 +68,7 @@ const Dock = () => {
         className={"dock-icon"} aria-label={name}
         data-tooltip-id={"dock-tooltip"} data-tooltip-content={name} data-tooltip-delay-show={150} disabled={!canOpen}
         onClick={() => toggleApp({id, canOpen})}>
-        <img src={`/images/${icon}`} alt={name} loading="lazy" className={canOpen?" ":"opacity-60"} />
+        <img src={asset(`/images/${icon}`)} alt={name} loading="lazy" className={canOpen?" ":"opacity-60"} />
                         </button>
                     </div>
                 ))}

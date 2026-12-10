@@ -3,7 +3,7 @@ import { Mail, Search } from "lucide-react";
 
 import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import WindowControls from "#components/WindowControls.jsx";
-import { gallery, photosLinks } from "#constants/index.js";
+import { asset, gallery, photosLinks } from "#constants/index.js";
 import useWindowStore from "#Store/Window.js";
 import clsx from "clsx";
 
@@ -56,7 +56,7 @@ const Photos = () => {
                                     openWindow("imgfile", {
                                         id,
                                         name: "Gallery image",
-                                        icon: "/images/image.png",
+                                        icon: asset("/images/image.png"),
                                         kind: "file",
                                         fileType: "img",
                                         imageUrl: img,
